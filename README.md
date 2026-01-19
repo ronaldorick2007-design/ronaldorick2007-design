@@ -1,4 +1,9 @@
 ## Hi there 👋
+Im Ronald Rick, a college student pursuing CSE B.tech degree
+
+Currently, im learning basics-intermediate python and java,
+
+Will move to DSA Soon
 
 <!--
 **ronaldorick2007-design/ronaldorick2007-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
